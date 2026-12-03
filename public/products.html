@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All — ELORA</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ ANNOUNCEMENT BAR ============ -->
+  <div class="announce-bar">
+    Complimentary shipping on orders over $75 · Use code <strong>ELORA10</strong> for 10% off
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top elora-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">ELORA</a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link active" href="products.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Collections</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Journal</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="#" class="nav-icon" title="Search"><i class="bi bi-search"></i></a>
+          <a href="login.html" class="nav-icon" title="Account"><i class="bi bi-person"></i></a>
+          <a href="cart.html" class="nav-icon position-relative" title="Cart">
+            <i class="bi bi-bag"></i>
+            <span class="cart-badge">2</span>
+          </a>
+          <a href="signup.html" class="nav-signup-btn">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ PAGE HEADER ============ -->
+  <section class="page-header">
+    <div class="container">
+      <p class="eyebrow">Shop</p>
+      <h1 class="page-title">All Products</h1>
+      <p class="page-sub">Discover our full collection of thoughtfully formulated skincare.</p>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCTS LAYOUT ============ -->
+  <section class="products-section">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- ============ LEFT: FILTER SIDEBAR ============ -->
+        <aside class="col-lg-3">
+          <div class="filter-sidebar">
+
+            <!-- Filter header -->
+            <div class="filter-head">
+              <h3 class="filter-title">Filters</h3>
+              <button class="filter-clear">Clear All</button>
+            </div>
+
+            <!-- Category -->
+            <div class="filter-block">
+              <h4 class="filter-heading">Category</h4>
+              <ul class="filter-list">
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox" checked>
+                    <span>All Products <small>(12)</small></span>
+                  </label>
+                </li>
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox">
+                    <span>Serums <small>(4)</small></span>
+                  </label>
+                </li>
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox">
+                    <span>Moisturizers <small>(3)</small></span>
+                  </label>
+                </li>
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox">
+                    <span>Cleansers <small>(2)</small></span>
+                  </label>
+                </li>
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox">
+                    <span>Treatments <small>(2)</small></span>
+                  </label>
+                </li>
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox">
+                    <span>Gift Sets <small>(1)</small></span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Price -->
+            <div class="filter-block">
+              <h4 class="filter-heading">Price Range</h4>
+              <ul class="filter-list">
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox">
+                    <span>Under $40</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox" checked>
+                    <span>$40 – $70</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox">
+                    <span>$70 – $100</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox">
+                    <span>Over $100</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Skin Concern -->
+            <div class="filter-block">
+              <h4 class="filter-heading">Skin Concern</h4>
+              <ul class="filter-list">
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox">
+                    <span>Hydration</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox">
+                    <span>Brightening</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox">
+                    <span>Anti-Aging</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="filter-check">
+                    <input type="checkbox">
+                    <span>Sensitivity</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </aside>
+
+        <!-- ============ RIGHT: PRODUCT GRID ============ -->
+        <div class="col-lg-9">
+
+          <!-- Top bar: results count + sort -->
+          <div class="products-topbar">
+            <p class="results-count">Showing <strong>12</strong> products</p>
+
+            <div class="sort-wrap">
+              <label for="sort" class="sort-label">Sort by:</label>
+              <select id="sort" class="sort-select">
+                <option>Featured</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+                <option>Newest</option>
+                <option>Best Selling</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Active filters (pills) -->
+          <div class="active-filters">
+            <span class="filter-pill">All Products <button>×</button></span>
+            <span class="filter-pill">$40 – $70 <button>×</button></span>
+          </div>
+
+          <!-- Products Grid -->
+          <div class="row g-4">
+
+            <!-- Product 1 -->
+            <div class="col-6 col-md-4">
+              <div class="product-card">
+                <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800') center/cover;"></div>                  <span class="product-tag">New</span>
+                </a>
+                <div class="product-info">
+                  <p class="product-cat">Serums</p>
+                  <h3 class="product-name"><a href="product-detail.html">Radiance Vitamin C Serum</a></h3>
+                  <div class="product-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <span>(48)</span>
+                  </div>
+                  <p class="product-price">$68.00</p>
+                </div>
+                <button class="btn-add-cart">
+                  <i class="bi bi-bag-plus"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-6 col-md-4">
+              <div class="product-card">
+                <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?w=800') center/cover;"></div>                </a>
+                <div class="product-info">
+                  <p class="product-cat">Moisturizers</p>
+                  <h3 class="product-name"><a href="product-detail.html">Hydra Silk Moisturizer</a></h3>
+                  <div class="product-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <span>(126)</span>
+                  </div>
+                  <p class="product-price">$54.00</p>
+                </div>
+                <button class="btn-add-cart">
+                  <i class="bi bi-bag-plus"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-6 col-md-4">
+              <div class="product-card">
+                <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800') center/cover;"></div>                  <span class="product-tag">Bestseller</span>
+                </a>
+                <div class="product-info">
+                  <p class="product-cat">Cleansers</p>
+                  <h3 class="product-name"><a href="product-detail.html">Velvet Cleansing Balm</a></h3>
+                  <div class="product-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                    <span>(64)</span>
+                  </div>
+                  <p class="product-price">$42.00</p>
+                </div>
+                <button class="btn-add-cart">
+                  <i class="bi bi-bag-plus"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-6 col-md-4">
+              <div class="product-card">
+                <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=800') center/cover;"></div>                </a>
+                <div class="product-info">
+                  <p class="product-cat">Treatments</p>
+                  <h3 class="product-name"><a href="product-detail.html">Overnight Recovery Oil</a></h3>
+                  <div class="product-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <span>(89)</span>
+                  </div>
+                  <p class="product-price">$76.00</p>
+                </div>
+                <button class="btn-add-cart">
+                  <i class="bi bi-bag-plus"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-6 col-md-4">
+              <div class="product-card">
+                <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=800') center/cover;"></div>                </a>
+                <div class="product-info">
+                  <p class="product-cat">Serums</p>
+                  <h3 class="product-name"><a href="product-detail.html">Niacinamide Clarity Serum</a></h3>
+                  <div class="product-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                    <span>(52)</span>
+                  </div>
+                  <p class="product-price">$58.00</p>
+                </div>
+                <button class="btn-add-cart">
+                  <i class="bi bi-bag-plus"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="col-6 col-md-4">
+              <div class="product-card">
+                <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1598452963314-b09f397a5c48?w=800') center/cover;"></div>                  <span class="product-tag">New</span>
+                </a>
+                <div class="product-info">
+                  <p class="product-cat">Moisturizers</p>
+                  <h3 class="product-name"><a href="product-detail.html">Rosewater Day Cream</a></h3>
+                  <div class="product-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <span>(37)</span>
+                  </div>
+                  <p class="product-price">$48.00</p>
+                </div>
+                <button class="btn-add-cart">
+                  <i class="bi bi-bag-plus"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="col-6 col-md-4">
+              <div class="product-card">
+                <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800') center/cover;"></div>                </a>
+                <div class="product-info">
+                  <p class="product-cat">Cleansers</p>
+                  <h3 class="product-name"><a href="product-detail.html">Gentle Foaming Cleanser</a></h3>
+                  <div class="product-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <span>(204)</span>
+                  </div>
+                  <p class="product-price">$36.00</p>
+                </div>
+                <button class="btn-add-cart">
+                  <i class="bi bi-bag-plus"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="col-6 col-md-4">
+              <div class="product-card">
+                <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1614859324967-bdf413c35a37?w=800') center/cover;"></div>                </a>
+                <div class="product-info">
+                  <p class="product-cat">Treatments</p>
+                  <h3 class="product-name"><a href="product-detail.html">Retinol Night Serum</a></h3>
+                  <div class="product-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                    <span>(43)</span>
+                  </div>
+                  <p class="product-price">$92.00</p>
+                </div>
+                <button class="btn-add-cart">
+                  <i class="bi bi-bag-plus"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+            <!-- Product 9 -->
+            <div class="col-6 col-md-4">
+              <div class="product-card">
+                <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800') center/cover;"></div>                  <span class="product-tag">Bestseller</span>
+                </a>
+                <div class="product-info">
+                  <p class="product-cat">Gift Sets</p>
+                  <h3 class="product-name"><a href="product-detail.html">The ELORA Ritual Set</a></h3>
+                  <div class="product-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <span>(156)</span>
+                  </div>
+                  <p class="product-price">$148.00</p>
+                </div>
+                <button class="btn-add-cart">
+                  <i class="bi bi-bag-plus"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+            <!-- Product 10 -->
+            <div class="col-6 col-md-4">
+              <div class="product-card">
+                <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1617897903246-719242758050?w=800') center/cover;"></div>                </a>
+                <div class="product-info">
+                  <p class="product-cat">Serums</p>
+                  <h3 class="product-name"><a href="product-detail.html">Hyaluronic Plumping Serum</a></h3>
+                  <div class="product-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <span>(71)</span>
+                  </div>
+                  <p class="product-price">$62.00</p>
+                </div>
+                <button class="btn-add-cart">
+                  <i class="bi bi-bag-plus"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+            <!-- Product 11 -->
+            <div class="col-6 col-md-4">
+              <div class="product-card">
+                <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1620916297397-a4a5402a3c6c?w=800') center/cover;"></div>                </a>
+                <div class="product-info">
+                  <p class="product-cat">Moisturizers</p>
+                  <h3 class="product-name"><a href="product-detail.html">Barrier Repair Balm</a></h3>
+                  <div class="product-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star"></i>
+                    <span>(58)</span>
+                  </div>
+                  <p class="product-price">$44.00</p>
+                </div>
+                <button class="btn-add-cart">
+                  <i class="bi bi-bag-plus"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+            <!-- Product 12 -->
+            <div class="col-6 col-md-4">
+              <div class="product-card">
+                <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1631730359585-38a4935cbec4?w=800') center/cover;"></div>                </a>
+                <div class="product-info">
+                  <p class="product-cat">Treatments</p>
+                  <h3 class="product-name"><a href="product-detail.html">Overnight Lip Mask</a></h3>
+                  <div class="product-rating">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-half"></i>
+                    <span>(112)</span>
+                  </div>
+                  <p class="product-price">$28.00</p>
+                </div>
+                <button class="btn-add-cart">
+                  <i class="bi bi-bag-plus"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- ============ PAGINATION ============ -->
+          <nav class="pagination-wrap">
+            <ul class="pagination-elora">
+              <li class="page-item-elora disabled"><a href="#"><i class="bi bi-chevron-left"></i></a></li>
+              <li class="page-item-elora active"><a href="#">1</a></li>
+              <li class="page-item-elora"><a href="#">2</a></li>
+              <li class="page-item-elora"><a href="#">3</a></li>
+              <li class="page-item-elora"><a href="#"><i class="bi bi-chevron-right"></i></a></li>
+            </ul>
+          </nav>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER (same as home) ============ -->
+  <section class="newsletter">
+    <div class="container text-center">
+      <p class="eyebrow">Join the Circle</p>
+      <h2>Enjoy 10% off your first order.</h2>
+      <p class="newsletter-sub">Sign up for gentle reminders, rituals, and early access.</p>
+
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit" class="btn-elora">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER (same as home) ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <h3 class="footer-brand">ELORA</h3>
+          <p class="footer-desc">
+            Skincare, refined. Thoughtfully formulated, meticulously crafted.
+          </p>
+          <div class="footer-socials">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-pinterest"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="#">Serums</a></li>
+            <li><a href="#">Moisturizers</a></li>
+            <li><a href="#">Cleansers</a></li>
+            <li><a href="#">Gift Sets</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">About</h4>
+          <ul class="footer-links">
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Ingredients</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Journal</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">Help</h4>
+          <ul class="footer-links">
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">Account</h4>
+          <ul class="footer-links">
+            <li><a href="login.html">Sign In</a></li>
+            <li><a href="signup.html">Register</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="#">Track Order</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 ELORA. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
