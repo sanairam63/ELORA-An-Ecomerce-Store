@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — ELORA</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="checkout-page">
+
+  <!-- ============ MINIMAL CHECKOUT NAVBAR ============ -->
+  <nav class="checkout-nav">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="index.html" class="auth-brand">ELORA</a>
+      <p class="checkout-nav-note">
+        <i class="bi bi-lock-fill"></i> Secure Checkout
+      </p>
+    </div>
+  </nav>
+
+  <!-- ============ CHECKOUT PROGRESS ============ -->
+  <div class="checkout-progress">
+    <div class="container">
+      <div class="progress-steps">
+        <div class="step done">
+          <span class="step-num"><i class="bi bi-check-lg"></i></span>
+          <span class="step-label">Bag</span>
+        </div>
+        <div class="step-line done"></div>
+        <div class="step active">
+          <span class="step-num">2</span>
+          <span class="step-label">Information</span>
+        </div>
+        <div class="step-line"></div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <span class="step-label">Payment</span>
+        </div>
+        <div class="step-line"></div>
+        <div class="step">
+          <span class="step-num">4</span>
+          <span class="step-label">Confirm</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ CHECKOUT MAIN ============ -->
+  <section class="checkout-section">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- ============ LEFT: FORMS ============ -->
+        <div class="col-lg-7">
+
+          <!-- Existing customer banner -->
+          <div class="checkout-banner">
+            <i class="bi bi-person-circle"></i>
+            <p>Already have an account? <a href="login.html" class="auth-link">Sign in</a> for faster checkout.</p>
+          </div>
+
+          <!-- ============ CONTACT INFORMATION ============ -->
+          <div class="checkout-block">
+            <div class="checkout-block-head">
+              <h3 class="checkout-block-title">
+                <span class="step-badge">1</span> Contact Information
+              </h3>
+            </div>
+
+            <form class="checkout-form">
+              <div class="form-group">
+                <label for="email" class="form-label-elora">Email Address</label>
+                <input type="email" id="email" class="input-elora" placeholder="you@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="phone" class="form-label-elora">Phone Number</label>
+                <input type="tel" id="phone" class="input-elora" placeholder="+92 300 1234567" required>
+              </div>
+
+              <div class="form-check form-check-elora">
+                <input class="form-check-input" type="checkbox" id="updates" checked>
+                <label class="form-check-label" for="updates">
+                  Send me order updates and skincare rituals
+                </label>
+              </div>
+            </form>
+          </div>
+
+          <!-- ============ SHIPPING ADDRESS ============ -->
+          <div class="checkout-block">
+            <div class="checkout-block-head">
+              <h3 class="checkout-block-title">
+                <span class="step-badge">2</span> Shipping Address
+              </h3>
+            </div>
+
+            <form class="checkout-form">
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="firstName" class="form-label-elora">First Name</label>
+                  <input type="text" id="firstName" class="input-elora" placeholder="Sana" required>
+                </div>
+                <div class="form-group">
+                  <label for="lastName" class="form-label-elora">Last Name</label>
+                  <input type="text" id="lastName" class="input-elora" placeholder="Iram" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="address" class="form-label-elora">Address</label>
+                <input type="text" id="address" class="input-elora" placeholder="House 12, Street 4, F-7/2" required>
+              </div>
+
+              <div class="form-group">
+                <label for="address2" class="form-label-elora">Apartment, suite, etc. (optional)</label>
+                <input type="text" id="address2" class="input-elora" placeholder="Apt 3B">
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="city" class="form-label-elora">City</label>
+                  <input type="text" id="city" class="input-elora" placeholder="Islamabad" required>
+                </div>
+                <div class="form-group">
+                  <label for="postal" class="form-label-elora">Postal Code</label>
+                  <input type="text" id="postal" class="input-elora" placeholder="44000" required>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="province" class="form-label-elora">Province</label>
+                  <select id="province" class="input-elora select-elora" required>
+                    <option value="">Select Province</option>
+                    <option>Punjab</option>
+                    <option>Sindh</option>
+                    <option>Khyber Pakhtunkhwa</option>
+                    <option>Balochistan</option>
+                    <option>Islamabad Capital Territory</option>
+                    <option>Gilgit-Baltistan</option>
+                    <option>Azad Kashmir</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="country" class="form-label-elora">Country</label>
+                  <select id="country" class="input-elora select-elora" required>
+                    <option>Pakistan</option>
+                    <option>United Arab Emirates</option>
+                    <option>United Kingdom</option>
+                    <option>United States</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-check form-check-elora">
+                <input class="form-check-input" type="checkbox" id="saveAddress">
+                <label class="form-check-label" for="saveAddress">
+                  Save this address for next time
+                </label>
+              </div>
+            </form>
+          </div>
+
+          <!-- ============ SHIPPING METHOD ============ -->
+          <div class="checkout-block">
+            <div class="checkout-block-head">
+              <h3 class="checkout-block-title">
+                <span class="step-badge">3</span> Shipping Method
+              </h3>
+            </div>
+
+            <div class="shipping-options">
+              <label class="shipping-option">
+                <input type="radio" name="shipping" value="standard" checked>
+                <div class="shipping-option-content">
+                  <div class="shipping-option-info">
+                    <strong>Standard Delivery</strong>
+                    <span>3 – 5 business days</span>
+                  </div>
+                  <span class="shipping-price">Free</span>
+                </div>
+              </label>
+
+              <label class="shipping-option">
+                <input type="radio" name="shipping" value="express">
+                <div class="shipping-option-content">
+                  <div class="shipping-option-info">
+                    <strong>Express Delivery</strong>
+                    <span>1 – 2 business days</span>
+                  </div>
+                  <span class="shipping-price">$15.00</span>
+                </div>
+              </label>
+
+              <label class="shipping-option">
+                <input type="radio" name="shipping" value="pickup">
+                <div class="shipping-option-content">
+                  <div class="shipping-option-info">
+                    <strong>Store Pickup</strong>
+                    <span>Ready within 24 hours · F-7 Islamabad</span>
+                  </div>
+                  <span class="shipping-price">Free</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- ============ PAYMENT METHOD ============ -->
+          <div class="checkout-block">
+            <div class="checkout-block-head">
+              <h3 class="checkout-block-title">
+                <span class="step-badge">4</span> Payment Method
+              </h3>
+              <div class="payment-secure">
+                <i class="bi bi-lock-fill"></i> 100% Secure
+              </div>
+            </div>
+
+            <div class="payment-options">
+
+              <!-- Card -->
+              <label class="payment-option">
+                <input type="radio" name="payment" value="card" checked>
+                <div class="payment-option-content">
+                  <div class="payment-option-head">
+                    <strong>Credit / Debit Card</strong>
+                    <div class="payment-brands">
+                      <span>VISA</span>
+                      <span>MC</span>
+                      <span>AMEX</span>
+                    </div>
+                  </div>
+
+                  <!-- Card fields (visible when card selected) -->
+                  <div class="card-fields">
+                    <div class="form-group">
+                      <label class="form-label-elora">Card Number</label>
+                      <input type="text" class="input-elora" placeholder="1234 5678 9012 3456">
+                    </div>
+                    <div class="form-row-2">
+                      <div class="form-group">
+                        <label class="form-label-elora">Expiry Date</label>
+                        <input type="text" class="input-elora" placeholder="MM / YY">
+                      </div>
+                      <div class="form-group">
+                        <label class="form-label-elora">CVC</label>
+                        <input type="text" class="input-elora" placeholder="123">
+                      </div>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label-elora">Name on Card</label>
+                      <input type="text" class="input-elora" placeholder="Sana Iram">
+                    </div>
+                  </div>
+                </div>
+              </label>
+
+              <!-- Cash on Delivery -->
+              <label class="payment-option">
+                <input type="radio" name="payment" value="cod">
+                <div class="payment-option-content">
+                  <div class="payment-option-head">
+                    <strong>Cash on Delivery</strong>
+                    <i class="bi bi-cash-coin payment-icon-sm"></i>
+                  </div>
+                  <p class="payment-hint">Pay in cash when your order arrives.</p>
+                </div>
+              </label>
+
+              <!-- JazzCash / EasyPaisa -->
+              <label class="payment-option">
+                <input type="radio" name="payment" value="jazzcash">
+                <div class="payment-option-content">
+                  <div class="payment-option-head">
+                    <strong>JazzCash / EasyPaisa</strong>
+                    <i class="bi bi-phone payment-icon-sm"></i>
+                  </div>
+                  <p class="payment-hint">A payment request will be sent to your mobile.</p>
+                </div>
+              </label>
+
+              <!-- PayPal -->
+              <label class="payment-option">
+                <input type="radio" name="payment" value="paypal">
+                <div class="payment-option-content">
+                  <div class="payment-option-head">
+                    <strong>PayPal</strong>
+                    <span class="payment-brand-paypal">PayPal</span>
+                  </div>
+                  <p class="payment-hint">You'll be redirected to PayPal to complete payment.</p>
+                </div>
+              </label>
+
+            </div>
+          </div>
+
+          <!-- ============ ORDER NOTES ============ -->
+          <div class="checkout-block">
+            <div class="checkout-block-head">
+              <h3 class="checkout-block-title">Order Notes (optional)</h3>
+            </div>
+            <textarea class="input-elora textarea-elora" rows="3" placeholder="Special instructions for your order..."></textarea>
+          </div>
+
+        </div>
+
+        <!-- ============ RIGHT: ORDER SUMMARY ============ -->
+        <div class="col-lg-5">
+          <div class="checkout-summary">
+            <h3 class="summary-title">Order Summary</h3>
+
+            <!-- Mini cart items -->
+            <div class="checkout-items">
+
+              <div class="checkout-item">
+<div class="checkout-item-thumb" style="background: url('https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=200') center/cover;">                  <span class="item-qty-badge">1</span>
+                </div>
+                <div class="checkout-item-info">
+                  <p class="checkout-item-name">Radiance Vitamin C Serum</p>
+                  <p class="checkout-item-variant">50 ml</p>
+                </div>
+                <span class="checkout-item-price">$68.00</span>
+              </div>
+
+              <div class="checkout-item">
+<div class="checkout-item-thumb" style="background: url('https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?w=200') center/cover;">                  <span class="item-qty-badge">2</span>
+                </div>
+                <div class="checkout-item-info">
+                  <p class="checkout-item-name">Hydra Silk Moisturizer</p>
+                  <p class="checkout-item-variant">60 ml</p>
+                </div>
+                <span class="checkout-item-price">$108.00</span>
+              </div>
+
+              <div class="checkout-item">
+<div class="checkout-item-thumb" style="background: url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=200') center/cover;">                  <span class="item-qty-badge">1</span>
+                </div>
+                <div class="checkout-item-info">
+                  <p class="checkout-item-name">Velvet Cleansing Balm</p>
+                  <p class="checkout-item-variant">100 ml</p>
+                </div>
+                <span class="checkout-item-price">$42.00</span>
+              </div>
+
+            </div>
+
+            <!-- Coupon applied -->
+            <div class="coupon-applied">
+              <div class="coupon-tag">
+                <i class="bi bi-tag-fill"></i> ELORA10
+              </div>
+              <button class="coupon-remove">×</button>
+            </div>
+
+            <!-- Summary rows -->
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span>Subtotal</span>
+                <span>$218.00</span>
+              </div>
+              <div class="summary-row">
+                <span>Shipping</span>
+                <span class="free-tag">Free</span>
+              </div>
+              <div class="summary-row">
+                <span>Tax (estimated)</span>
+                <span>$15.26</span>
+              </div>
+              <div class="summary-row discount-row">
+                <span>Discount (10%)</span>
+                <span>−$21.80</span>
+              </div>
+            </div>
+
+            <hr class="summary-divider">
+
+            <!-- Total -->
+            <div class="summary-total">
+              <span>Total</span>
+              <span class="total-amount">$211.46</span>
+            </div>
+
+            <!-- Place order -->
+            <button class="btn-elora btn-full btn-place-order">
+              <i class="bi bi-lock-fill"></i> Place Order
+            </button>
+
+            <!-- Or back to cart -->
+            <a href="cart.html" class="back-to-cart">
+              <i class="bi bi-arrow-left"></i> Return to Bag
+            </a>
+
+            <!-- Trust badges -->
+            <div class="checkout-trust">
+              <div class="trust-item">
+                <i class="bi bi-shield-check"></i>
+                <span>Secure SSL encryption</span>
+              </div>
+              <div class="trust-item">
+                <i class="bi bi-arrow-repeat"></i>
+                <span>30-day easy returns</span>
+              </div>
+              <div class="trust-item">
+                <i class="bi bi-headset"></i>
+                <span>24/7 customer support</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SIMPLE FOOTER ============ -->
+  <footer class="checkout-footer">
+    <div class="container text-center">
+      <p>© 2025 ELORA · Skincare, refined. · All rights reserved.</p>
+      <div class="checkout-footer-links">
+        <a href="#">Privacy</a>
+        <span>·</span>
+        <a href="#">Terms</a>
+        <span>·</span>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Show/hide card fields based on payment selection -->
+  <script>
+    const paymentOptions = document.querySelectorAll('input[name="payment"]');
+    const cardFields = document.querySelector('.card-fields');
+
+    paymentOptions.forEach(opt => {
+      opt.addEventListener('change', () => {
+        if (opt.value === 'card') {
+          cardFields.style.display = 'block';
+        } else {
+          cardFields.style.display = 'none';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Bag — ELORA</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ ANNOUNCEMENT BAR ============ -->
+  <div class="announce-bar">
+    Complimentary shipping on orders over $75 · Use code <strong>ELORA10</strong> for 10% off
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top elora-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">ELORA</a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="products.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Collections</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Journal</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="#" class="nav-icon" title="Search"><i class="bi bi-search"></i></a>
+          <a href="login.html" class="nav-icon" title="Account"><i class="bi bi-person"></i></a>
+          <a href="cart.html" class="nav-icon position-relative" title="Cart">
+            <i class="bi bi-bag"></i>
+            <span class="cart-badge">3</span>
+          </a>
+          <a href="signup.html" class="nav-signup-btn">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ PAGE HEADER ============ -->
+  <section class="cart-header">
+    <div class="container">
+      <p class="eyebrow">Your Bag</p>
+      <h1 class="page-title">Shopping Cart</h1>
+      <p class="page-sub">Review your selected items before checkout.</p>
+    </div>
+  </section>
+
+  <!-- ============ CART CONTENT ============ -->
+  <section class="cart-section">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- ============ LEFT: CART ITEMS ============ -->
+        <div class="col-lg-8">
+
+          <div class="cart-items-wrap">
+
+            <!-- Cart header row -->
+            <div class="cart-header-row">
+              <span class="col-product">Product</span>
+              <span class="col-price">Price</span>
+              <span class="col-qty">Quantity</span>
+              <span class="col-total">Total</span>
+              <span class="col-remove"></span>
+            </div>
+
+            <!-- Item 1 -->
+            <div class="cart-item">
+              <div class="cart-product">
+<div class="cart-thumb" style="background: url('https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=300') center/cover;"></div>                <div class="cart-product-info">
+                  <p class="cart-cat">Serums</p>
+                  <h3 class="cart-name"><a href="product-detail.html">Radiance Vitamin C Serum</a></h3>
+                  <p class="cart-variant">Size: 50 ml</p>
+                </div>
+              </div>
+
+              <div class="cart-price">$68.00</div>
+
+              <div class="cart-qty">
+                <button class="qty-btn" aria-label="Decrease">−</button>
+                <input type="text" value="1" class="qty-input" readonly>
+                <button class="qty-btn" aria-label="Increase">+</button>
+              </div>
+
+              <div class="cart-subtotal">$68.00</div>
+
+              <button class="cart-remove" aria-label="Remove item">
+                <i class="bi bi-x-lg"></i>
+              </button>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="cart-item">
+              <div class="cart-product">
+<div class="cart-thumb" style="background: url('https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?w=300') center/cover;"></div>                <div class="cart-product-info">
+                  <p class="cart-cat">Moisturizers</p>
+                  <h3 class="cart-name"><a href="product-detail.html">Hydra Silk Moisturizer</a></h3>
+                  <p class="cart-variant">Size: 60 ml</p>
+                </div>
+              </div>
+
+              <div class="cart-price">$54.00</div>
+
+              <div class="cart-qty">
+                <button class="qty-btn" aria-label="Decrease">−</button>
+                <input type="text" value="2" class="qty-input" readonly>
+                <button class="qty-btn" aria-label="Increase">+</button>
+              </div>
+
+              <div class="cart-subtotal">$108.00</div>
+
+              <button class="cart-remove" aria-label="Remove item">
+                <i class="bi bi-x-lg"></i>
+              </button>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="cart-item">
+              <div class="cart-product">
+<div class="cart-thumb" style="background: url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=300') center/cover;"></div>                <div class="cart-product-info">
+                  <p class="cart-cat">Cleansers</p>
+                  <h3 class="cart-name"><a href="product-detail.html">Velvet Cleansing Balm</a></h3>
+                  <p class="cart-variant">Size: 100 ml</p>
+                </div>
+              </div>
+
+              <div class="cart-price">$42.00</div>
+
+              <div class="cart-qty">
+                <button class="qty-btn" aria-label="Decrease">−</button>
+                <input type="text" value="1" class="qty-input" readonly>
+                <button class="qty-btn" aria-label="Increase">+</button>
+              </div>
+
+              <div class="cart-subtotal">$42.00</div>
+
+              <button class="cart-remove" aria-label="Remove item">
+                <i class="bi bi-x-lg"></i>
+              </button>
+            </div>
+
+          </div>
+
+          <!-- Cart actions -->
+          <div class="cart-actions">
+            <a href="products.html" class="btn-continue">
+              <i class="bi bi-arrow-left"></i> Continue Shopping
+            </a>
+            <button class="btn-update-cart">
+              <i class="bi bi-arrow-clockwise"></i> Update Cart
+            </button>
+          </div>
+
+          <!-- Coupon box -->
+          <div class="coupon-box">
+            <h4 class="coupon-title">Have a promo code?</h4>
+            <div class="coupon-form">
+              <input type="text" placeholder="Enter coupon code" class="coupon-input">
+              <button class="btn-coupon">Apply</button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ============ RIGHT: ORDER SUMMARY ============ -->
+        <div class="col-lg-4">
+          <div class="order-summary">
+            <h3 class="summary-title">Order Summary</h3>
+
+            <!-- Free shipping progress -->
+            <div class="shipping-progress">
+              <p class="shipping-msg">
+                <i class="bi bi-truck"></i>
+                You're <strong>$25.00</strong> away from free shipping
+              </p>
+              <div class="progress-bar-elora">
+                <div class="progress-fill" style="width: 67%;"></div>
+              </div>
+            </div>
+
+            <!-- Summary rows -->
+            <div class="summary-rows">
+              <div class="summary-row">
+                <span>Subtotal</span>
+                <span>$218.00</span>
+              </div>
+              <div class="summary-row">
+                <span>Shipping</span>
+                <span class="free-tag">Free</span>
+              </div>
+              <div class="summary-row">
+                <span>Tax (estimated)</span>
+                <span>$15.26</span>
+              </div>
+              <div class="summary-row discount-row">
+                <span>Discount (ELORA10)</span>
+                <span>−$21.80</span>
+              </div>
+            </div>
+
+            <!-- Divider -->
+            <hr class="summary-divider">
+
+            <!-- Total -->
+            <div class="summary-total">
+              <span>Total</span>
+              <span class="total-amount">$211.46</span>
+            </div>
+
+            <!-- Checkout button -->
+            <a href="checkout.html" class="btn-elora btn-full btn-checkout">
+              Proceed to Checkout <i class="bi bi-arrow-right"></i>
+            </a>
+
+            <!-- Trust badges -->
+            <div class="summary-trust">
+              <div class="trust-item">
+                <i class="bi bi-lock"></i>
+                <span>Secure checkout</span>
+              </div>
+              <div class="trust-item">
+                <i class="bi bi-arrow-repeat"></i>
+                <span>30-day returns</span>
+              </div>
+            </div>
+
+            <!-- Payment methods -->
+            <div class="payment-methods">
+              <p class="payment-label">We Accept</p>
+              <div class="payment-icons">
+                <span class="payment-icon">VISA</span>
+                <span class="payment-icon">MC</span>
+                <span class="payment-icon">AMEX</span>
+                <span class="payment-icon">PayPal</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ YOU MAY ALSO LIKE ============ -->
+  <section class="related-products">
+    <div class="container">
+      <div class="section-head text-center">
+        <p class="eyebrow">You May Also Like</p>
+        <h2>Complete Your Ritual</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-6 col-lg-3">
+          <div class="product-card">
+            <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=800') center/cover;"></div>            </a>
+            <div class="product-info">
+              <p class="product-cat">Treatments</p>
+              <h3 class="product-name"><a href="product-detail.html">Overnight Recovery Oil</a></h3>
+              <p class="product-price">$76.00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <div class="product-card">
+            <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1617897903246-719242758050?w=800') center/cover;"></div>            </a>
+            <div class="product-info">
+              <p class="product-cat">Serums</p>
+              <h3 class="product-name"><a href="product-detail.html">Hyaluronic Plumping Serum</a></h3>
+              <p class="product-price">$62.00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <div class="product-card">
+            <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1620916297397-a4a5402a3c6c?w=800') center/cover;"></div>            </a>
+            <div class="product-info">
+              <p class="product-cat">Moisturizers</p>
+              <h3 class="product-name"><a href="product-detail.html">Barrier Repair Balm</a></h3>
+              <p class="product-price">$44.00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <div class="product-card">
+            <a href="product-detail.html" class="product-image-link">
+<div class="product-image" style="background: url('https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800') center/cover;"></div>            </a>
+            <div class="product-info">
+              <p class="product-cat">Gift Sets</p>
+              <h3 class="product-name"><a href="product-detail.html">The ELORA Ritual Set</a></h3>
+              <p class="product-price">$148.00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <h3 class="footer-brand">ELORA</h3>
+          <p class="footer-desc">
+            Skincare, refined. Thoughtfully formulated, meticulously crafted.
+          </p>
+          <div class="footer-socials">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-pinterest"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="products.html">All Products</a></li>
+            <li><a href="#">Serums</a></li>
+            <li><a href="#">Moisturizers</a></li>
+            <li><a href="#">Cleansers</a></li>
+            <li><a href="#">Gift Sets</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">About</h4>
+          <ul class="footer-links">
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Ingredients</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Journal</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">Help</h4>
+          <ul class="footer-links">
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h4 class="footer-heading">Account</h4>
+          <ul class="footer-links">
+            <li><a href="login.html">Sign In</a></li>
+            <li><a href="signup.html">Register</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="#">Track Order</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 ELORA. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Quantity buttons (visual only for now) -->
+  <script>
+    document.querySelectorAll('.cart-qty').forEach(qty => {
+      const input = qty.querySelector('.qty-input');
+      qty.querySelectorAll('.qty-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          let val = parseInt(input.value) || 1;
+          if (btn.textContent.trim() === '+') val++;
+          else if (val > 1) val--;
+          input.value = val;
+        });
+      });
+    });
+  </script>
+</body>
+</html>

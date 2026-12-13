@@ -1,0 +1,37 @@
+/* Small additions needed only by the React version (toast, validation, empty states...) */
+.toast-elora { position: fixed; bottom: 24px; right: 24px; z-index: 2000; display: flex; align-items: center; gap: 10px;
+  background: var(--espresso); color: #fff; padding: 14px 20px; border-radius: 4px; font-size: .9rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,.2); animation: toastIn .25s ease; }
+.toast-elora i { color: var(--gold); }
+@keyframes toastIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+.field-error { color: #b3261e; font-size: .8rem; margin-top: 6px; }
+.input-elora.is-invalid { border-color: #b3261e; }
+.form-alert { padding: 12px 16px; border-radius: 4px; font-size: .88rem; margin-bottom: 16px; }
+.form-alert.error { background: #fdecea; color: #8a1c14; }
+.form-alert.success { background: #eaf4ec; color: #1f5a2c; }
+
+.nav-user { font-size: .85rem; color: var(--muted); margin-right: 6px; }
+.nav-actions .nav-icon { cursor: pointer; }
+.cart-badge-hidden { display: none; }
+
+.empty-state { text-align: center; padding: 90px 0; }
+.empty-state i { font-size: 3rem; color: var(--gold); }
+.empty-state h3 { font-family: 'Cormorant Garamond', serif; margin: 16px 0 8px; }
+.empty-state p { color: var(--muted); margin-bottom: 24px; }
+
+.newsletter-msg { margin-top: 14px; font-size: .9rem; }
+
+.review-form { background: var(--card); border: 1px solid var(--border); padding: 24px; margin-bottom: 28px; }
+.review-form h4 { font-family: 'Cormorant Garamond', serif; margin-bottom: 16px; }
+.star-input { display: flex; gap: 4px; margin-bottom: 14px; }
+.star-input button { background: none; border: 0; padding: 0; font-size: 1.5rem; color: var(--gold); cursor: pointer; }
+.review-form-actions { display: flex; gap: 12px; align-items: center; }
+
+.order-success { max-width: 640px; margin: 0 auto; text-align: center; padding: 80px 16px; }
+.order-success .check { font-size: 4rem; color: var(--gold); }
+.order-success h1 { font-family: 'Cormorant Garamond', serif; margin: 12px 0; }
+.order-success .order-box { background: var(--card); border: 1px solid var(--border); padding: 20px; margin: 28px 0; text-align: left; }
+.order-success .order-line { display: flex; justify-content: space-between; padding: 6px 0; font-size: .92rem; }
+
+.btn-link-plain { background: none; border: 0; padding: 0; cursor: pointer; }
